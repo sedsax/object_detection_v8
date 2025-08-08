@@ -9,7 +9,7 @@ if __name__ == "__main__":
     # Eğitim parametreleri D:\Projects\object_detect_v8\ultralytics\ultralytics\cfg\models\v8\yolov8-ghost-p2.yaml
     model.train(
         data='dataset/data.yaml',  # Eğitim verisi için YAML dosyası
-        epochs=15,           # Eğitim epoch sayısı
+        epochs=10,           # Eğitim epoch sayısı
         imgsz=640,           # Görüntü boyutu
         batch=4,            # Batch size
     )
